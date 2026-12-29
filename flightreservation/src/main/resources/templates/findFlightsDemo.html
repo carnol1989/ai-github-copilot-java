@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Find Flights</title>
+</head>
+<body>
+<main>
+	<h1>Find Flights</h1>
+	<form th:action="@{/findFlights}" method="get">
+		<div>
+			<label for="from">From</label>
+			<input id="from" name="from" type="text" required>
+		</div>
+		<div>
+			<label for="to">To</label>
+			<input id="to" name="to" type="text" required>
+		</div>
+		<div>
+			<label for="departureDate">Departure date</label>
+			<input id="departureDate" name="departureDate" type="date" required>
+		</div>
+		<button type="submit">Search flights</button>
+	</form>
+</main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# Java / Maven
+**/target/
+**/build/
+*.class
+*.log
+
+# Angular / React / Node
+**/node_modules/
+**/dist/
+**/.angular/
+
+# VS Code / IntelliJ
+.vscode/
+.idea/
+*.iml
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
