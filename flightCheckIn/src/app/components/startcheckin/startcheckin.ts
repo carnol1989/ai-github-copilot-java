@@ -6,6 +6,7 @@ import { ReservationService } from '../../services/checkin';
 @Component({
   imports: [FormsModule],
   selector: 'app-startcheckin',
+  standalone: true,
   styleUrl: './startcheckin.css',
   templateUrl: './startcheckin.html',
 })
@@ -21,10 +22,11 @@ export class Startcheckin {
         console.log('Reservation data:', data);
         this.service.reservationData = data;
         this.router.navigate(['/checkIn']);
-      },
+      }/*,
       (error) => {
+        console.error('HTTP Status:', error.status);
         console.error('Error fetching reservation:', error);
-      }
+      }*/
     );
   }
 
